@@ -1,7 +1,7 @@
 # engenharia_de_dados
 # 🛠️ projetos_fundamentos_engenharia_dados
 
-<img src="https://img.icons8.com/external-flat-juicy-fish/452/external-big-data-big-data-flat-flat-juicy-fish-6.png" width="100"/>
+<img src="[https://img.icons8.com/external-flat-juicy-fish/452/external-big-data-big-data-flat-flat-juicy-fish-6.png](https://learn.microsoft.com/pt-br/azure/architecture/solution-ideas/media/ingest-etl-and-stream-processing-with-azure-databricks.svg#lightbox)" width="100"/>
 
 Este repositório contém uma coleção de projetos e laboratórios desenvolvidos para praticar os fundamentos da **Engenharia de Dados**.
 

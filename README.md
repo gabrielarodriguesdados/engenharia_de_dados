@@ -1,6 +1,4 @@
-# engenharia_de_dados
-# 🛠️ projetos_fundamentos_engenharia_dados
-
+# projetos_fundamentos_engenharia_dados
 # 🛠️ projetos_fundamentos_engenharia_dados
 
 <p align="center">

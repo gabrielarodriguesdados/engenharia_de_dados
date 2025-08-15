@@ -1,7 +1,13 @@
 # engenharia_de_dados
 # 🛠️ projetos_fundamentos_engenharia_dados
 
-[<img src="https://learn.microsoft.com/pt-br/azure/architecture/solution-ideas/media/ingest-etl-and-stream-processing-with-azure-databricks.svg" width="100"/>](https://learn.microsoft.com/pt-br/azure/architecture/solution-ideas/media/ingest-etl-and-stream-processing-with-azure-databricks.svg#lightbox)
+# 🛠️ projetos_fundamentos_engenharia_dados
+
+<p align="center">
+  <a href="https://learn.microsoft.com/pt-br/azure/architecture/solution-ideas/media/ingest-etl-and-stream-processing-with-azure-databricks.svg#lightbox">
+    <img src="https://learn.microsoft.com/pt-br/azure/architecture/solution-ideas/media/ingest-etl-and-stream-processing-with-azure-databricks.svg" width="600"/>
+  </a>
+</p>
 
 Este repositório reúne projetos e laboratórios voltados para o aprendizado e prática dos conceitos fundamentais da **Engenharia de Dados**.
 
@@ -58,5 +64,6 @@ O material é ideal para quem deseja desenvolver autonomia na construção e man
 
 📌 **Resumo**:  
 Este repositório demonstra habilidades essenciais em Engenharia de Dados, cobrindo desde a ingestão até a disponibilização de dados, com exemplos práticos e tecnologias amplamente utilizadas no mercado.
+
 
 
